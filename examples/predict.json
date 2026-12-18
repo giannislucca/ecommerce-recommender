@@ -1,0 +1,19 @@
+{
+  "record": {
+    "seller_id": "example-seller",
+    "price": 99.9,
+    "freight_value": 12.0,
+    "product_category_name": "beleza_saude",
+    "product_category_name_english": "health_beauty",
+    "product_weight_g": 600,
+    "product_length_cm": 25,
+    "product_height_cm": 12,
+    "product_width_cm": 18,
+    "order_status": "delivered",
+    "delivery_time_days": 7,
+    "delay_vs_estimated_days": 2,
+    "main_payment_type": "credit_card",
+    "max_installments": 2,
+    "total_payment_value": 111.9
+  }
+}
